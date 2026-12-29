@@ -1,0 +1,279 @@
+[
+  {
+    "id": "adventurers_guild",
+    "name": "Guilda dos Aventureiros",
+    "type": "social_hub",
+    "position": [
+      39,
+      0,
+      -29
+    ],
+    "activities": [
+      "contratos_diarios",
+      "quadro_de_missoes",
+      "grupos",
+      "ranking",
+      "trofeus",
+      "treino"
+    ]
+  },
+  {
+    "id": "alvorada_hospital",
+    "name": "Hospital de Alvorada",
+    "type": "service_hub",
+    "position": [
+      70,
+      0,
+      18
+    ],
+    "activities": [
+      "cura",
+      "ressuscitacao_controlada",
+      "tratamento_de_status",
+      "missao_medica"
+    ]
+  },
+  {
+    "id": "blue_lake_fishing",
+    "name": "Lago Azul",
+    "type": "fishing",
+    "position": [
+      -72,
+      0,
+      300
+    ],
+    "activities": [
+      "pesca",
+      "torneio_de_pesca",
+      "recolha_de_plantas"
+    ]
+  },
+  {
+    "id": "great_river",
+    "name": "Grande Rio de Alvorada",
+    "type": "exploration",
+    "position": [
+      220,
+      0,
+      -15
+    ],
+    "activities": [
+      "pesca",
+      "barcos",
+      "corrida_de_canoas",
+      "tesouros_ribeirinhos"
+    ]
+  },
+  {
+    "id": "fishing_harbor",
+    "name": "Porto dos Pescadores",
+    "type": "coastal_hub",
+    "position": [
+      455,
+      0,
+      -175
+    ],
+    "activities": [
+      "pesca",
+      "comercio",
+      "navegacao",
+      "reparacao_de_barcos"
+    ]
+  },
+  {
+    "id": "lighthouse",
+    "name": "Farol Oriental",
+    "type": "landmark",
+    "position": [
+      480,
+      0,
+      -280
+    ],
+    "activities": [
+      "exploracao",
+      "missao_de_resgate",
+      "tesouro"
+    ]
+  },
+  {
+    "id": "farm_valley",
+    "name": "Vale das Fazendas",
+    "type": "life_skills",
+    "position": [
+      -110,
+      0,
+      -505
+    ],
+    "activities": [
+      "agricultura",
+      "colheita",
+      "animais",
+      "entregas"
+    ]
+  },
+  {
+    "id": "horse_track",
+    "name": "Pista de Cavalos",
+    "type": "racing",
+    "position": [
+      160,
+      0,
+      -490
+    ],
+    "activities": [
+      "corrida_de_montaria",
+      "treino_de_montaria"
+    ]
+  },
+  {
+    "id": "mountain_mine",
+    "name": "Mina da Serra",
+    "type": "gathering",
+    "position": [
+      -485,
+      0,
+      -108
+    ],
+    "activities": [
+      "mineracao",
+      "minerios_raros",
+      "expedicao"
+    ]
+  },
+  {
+    "id": "crystal_cave",
+    "name": "Caverna dos Cristais",
+    "type": "dungeon_exploration",
+    "position": [
+      -500,
+      0,
+      -250
+    ],
+    "activities": [
+      "cristais",
+      "boss_secreto",
+      "tesouro"
+    ]
+  },
+  {
+    "id": "hot_springs",
+    "name": "Termas de Aetherfall",
+    "type": "social_rest",
+    "position": [
+      -350,
+      0,
+      330
+    ],
+    "activities": [
+      "descanso",
+      "eventos_sociais",
+      "fotografia"
+    ]
+  },
+  {
+    "id": "secret_grove",
+    "name": "Bosque Secreto",
+    "type": "discovery",
+    "position": [
+      -345,
+      0,
+      30
+    ],
+    "activities": [
+      "colecionaveis",
+      "missao_secreta",
+      "criatura_rara"
+    ]
+  },
+  {
+    "id": "observatory",
+    "name": "Observatorio Antigo",
+    "type": "discovery",
+    "position": [
+      -410,
+      0,
+      420
+    ],
+    "activities": [
+      "puzzle",
+      "observacao",
+      "lore"
+    ]
+  },
+  {
+    "id": "treasure_routes",
+    "name": "Rotas de Tesouros",
+    "type": "repeatable_exploration",
+    "position": [
+      0,
+      0,
+      0
+    ],
+    "activities": [
+      "mapas_fragmentados",
+      "caches_semanais",
+      "pistas"
+    ]
+  },
+  {
+    "id": "player_housing",
+    "name": "Lotes de Moradia",
+    "type": "player_housing",
+    "position": [
+      235,
+      0,
+      -455
+    ],
+    "activities": [
+      "construir_casa",
+      "decorar",
+      "jardim",
+      "visitas_cooperativas"
+    ]
+  },
+  {
+    "id": "merchant_caravan",
+    "name": "Rota da Caravana",
+    "type": "trade_event",
+    "position": [
+      300,
+      0,
+      -300
+    ],
+    "activities": [
+      "escolta_cooperativa",
+      "defesa_de_caravana",
+      "entregas"
+    ]
+  },
+  {
+    "id": "world_event_arena",
+    "name": "Arena dos Eventos Mundiais",
+    "type": "community_event",
+    "position": [
+      335,
+      0,
+      -455
+    ],
+    "activities": [
+      "boss_mundial",
+      "desafios_cooperativos",
+      "eventos_sazonais"
+    ]
+  },
+  {
+    "id": "city_exchange",
+    "name": "Banco e Casa de Câmbio",
+    "type": "economy_hub",
+    "position": [
+      -95,
+      0,
+      -455
+    ],
+    "activities": [
+      "deposito_seguro",
+      "trocas",
+      "casa_de_leiloes"
+    ]
+  }
+]

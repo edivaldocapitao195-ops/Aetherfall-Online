@@ -1,0 +1,104 @@
+{
+  "title": "Aetherfall Online — Mundo Aberto Expandido",
+  "full_file": "Aetherfall_Mundo_Aberto_Expandido.glb",
+  "geometries": 5500,
+  "bounds": [
+    [
+      -630.0,
+      -38.28,
+      -630.0
+    ],
+    [
+      725.0,
+      235.0,
+      630.0
+    ]
+  ],
+  "bytes": 3932028,
+  "zones": {
+    "Cidade": {
+      "geometries": 1568,
+      "file": "Cidadela_Alvorada_Expandida.glb"
+    },
+    "Floresta": {
+      "geometries": 522,
+      "file": "Floresta_Esmeralda.glb"
+    },
+    "Deserto": {
+      "geometries": 270,
+      "file": "Deserto_das_Areias.glb"
+    },
+    "Ruinas": {
+      "geometries": 43,
+      "file": "Ruinas_Antigas.glb"
+    },
+    "Planicies": {
+      "geometries": 214,
+      "file": "Planicies_de_Aetherfall.glb"
+    },
+    "Castelo": {
+      "geometries": 36,
+      "file": "Castelo_de_Alvorada.glb"
+    },
+    "Dungeon": {
+      "geometries": 35,
+      "file": "Dungeon_Andar_1_Boss.glb"
+    },
+    "Torre54": {
+      "geometries": 13,
+      "file": "Torre_dos_54_Andares.glb"
+    },
+    "Costa_e_Portos": {
+      "geometries": 446,
+      "file": "Costa_e_Portos.glb"
+    },
+    "Rios_e_Lagos": {
+      "geometries": 347,
+      "file": "Rios_e_Lagos.glb"
+    },
+    "Fazendas_e_Aldeias": {
+      "geometries": 1548,
+      "file": "Fazendas_e_Aldeias.glb"
+    },
+    "Montanhas_e_Minas": {
+      "geometries": 78,
+      "file": "Montanhas_e_Minas.glb"
+    },
+    "Segredos_e_Exploracao": {
+      "geometries": 380,
+      "file": "Segredos_e_Exploracao.glb"
+    }
+  },
+  "poi_count": 18,
+  "new_feature_groups": [
+    "Guilda dos Aventureiros",
+    "Hospital de Alvorada",
+    "Grande Rio",
+    "Lago Azul",
+    "Cascata",
+    "Porto dos Pescadores",
+    "Fazendas",
+    "Montanhas e Mina",
+    "Caverna dos Cristais",
+    "Termas",
+    "Observatorio",
+    "Bosque Secreto",
+    "Moradias de Jogadores",
+    "Caravana Mercante",
+    "Arena de Eventos Mundiais"
+  ],
+  "reload_geometries": 5500,
+  "reload_bounds": [
+    [
+      -630.0,
+      -38.279998779296875,
+      -630.0
+    ],
+    [
+      725.0,
+      235.0,
+      630.0
+    ]
+  ],
+  "reload_ok": true
+}

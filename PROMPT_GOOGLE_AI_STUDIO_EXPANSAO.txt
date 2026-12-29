@@ -1,0 +1,68 @@
+EXPANSAO DO AETHERFALL ONLINE — INTEGRAR O MUNDO ABERTO EXPANDIDO SEM APAGAR SISTEMAS
+
+FICHEIRO PRINCIPAL: Aetherfall_Mundo_Aberto_Expandido.glb
+O pacote inclui chunks GLB por zona, PONTOS_DE_INTERESSE_E_ATIVIDADES.json e um mapa esquematico.
+
+ANTES DE ALTERAR:
+1. Analisa o projeto real e identifica o renderizador, coordenadas, escala, sistema de colisao, câmara, streaming e estrutura multiplayer/Firebase.
+2. Faz backup/branch. Não publiques nem substituas o cenário atual até os testes passarem.
+3. Não assumes Three.js: o histórico do projeto diz que foi criado um motor WebGL próprio. Verifica o código.
+
+PRESERVAR O JOGO EXISTENTE:
+- Login Google/Firebase, perfis e nomes de utilizador.
+- Personagens permanentes, criador de personagem e classes permanentes Espada, Arco, Machado e Lança.
+- Combate, habilidades, inventário, equipamentos, XP, níveis, loot, morte e regras de progressão atuais.
+- Equipas até 4, chat, NPCs, missões e sincronização multiplayer.
+- Controlos PC e telemóvel, modo paisagem, HUD e desempenho mobile.
+- Não remover nem simplificar o edifício existente Sede_da_Guilda: é a Guilda dos Aventureiros. Foi acrescentada sinalização, quadros de contratos, pátio de treino, alvos e troféus.
+- Não remover nem substituir Clinica_da_Cura: foi ampliada visualmente como Hospital de Alvorada, com cruz, recepção, enfermaria, camas, medicamentos e pátio.
+
+NOVAS ZONAS VISUAIS:
+- Rio Alvorada e Lago Azul, cascata, margens, pontes e locais de pesca.
+- Costa Oriental, mar, Porto dos Pescadores, cais, barcos, mercado de peixe e farol.
+- Vale das Fazendas, campos agrícolas, moinho, celeiro, currais e pista de cavalos.
+- Serra e Minas, entrada de mina, carris, carrinho, veios minerais e Caverna dos Cristais.
+- Termas, Observatório Antigo, Bosque Secreto, miradouros, acampamentos, plantas raras, baús secretos e checkpoints de parkour.
+- Cidade tem a Guilda dos Aventureiros e o Hospital de Alvorada destacados.
+
+IMPORTAR POR FASES:
+FASE 1: testar Cidadela_Alvorada_Expandida.glb; validar escala, materiais, câmara e performance. Confirmar que o jogador aparece no Ponto_Spawn_Jogador_Cidade.
+FASE 2: configurar colisores simplificados para solo, paredes, rochas, edifícios, pontes e margens. As superfícies de água não devem bloquear o jogador se o jogo tiver natação/barcos; caso natação não exista, criar margens e limites seguros.
+FASE 3: integrar chunks separados por zona, usando carregamento/descarregamento por distância para telemóveis. Não carregar todos os detalhes distantes simultaneamente.
+FASE 4: implementar água com shader/efeito animado no motor, som ambiente, cascata, ciclo dia/noite e clima, mantendo estes efeitos leves.
+FASE 5: ligar portas e telhados das casas. As peças com nomes contendo Telhado podem ser ocultadas ao entrar e restauradas ao sair. Os interiores já têm mobília estática, mas móveis só são interativos se for implementada lógica.
+FASE 6: ligar os POIs do JSON aos sistemas do jogo. Os POIs são âncoras visuais, não funcionalidades já prontas.
+
+SISTEMAS DE LONGA DURAÇÃO A IMPLEMENTAR COM DADOS REAIS:
+1. Guilda dos Aventureiros: contratos diários/semanais, quadro de recompensas, níveis de reputação, missões em grupo, expedições, ranking sazonal e troféus. Guardar estado no Firebase com validação server-side.
+2. Hospital: recuperação após derrota conforme as regras atuais do jogo, curas, estados/efeitos, NPCs médicos e missões de ajuda. Não alterar as regras de morte existentes sem autorização.
+3. Pesca: espécies por bioma, raridades, isco, coleção, torneios e mercado.
+4. Agricultura: plantar, regar, colher, sementes sazonais, entregas e reputação dos fazendeiros.
+5. Mineração e alquimia: veios com reaparecimento controlado, materiais raros, receitas e fabricação.
+6. Exploração: mapas fragmentados, pistas, baús semanais, puzzles, locais secretos, coleções e conquistas.
+7. Corridas: montarias, pistas, tempos e tabelas de classificação.
+8. Eventos mundiais: bosses, caravanas, invasões e festivais com horários, limites e recompensas equilibradas.
+9. Social: porto, mercado, guildas, atividades cooperativas e espaços de encontro.
+
+10. Habitação dos jogadores: permitir reivindicar um dos lotes marcados, construir e decorar uma casa, guardar decoração e permissões no Firebase e visitar casas de amigos.
+11. Comércio: banco, casa de leilões, lojas de jogadores, trocas seguras e histórico de transações.
+12. Bestiário e coleções: registar criaturas encontradas, peixes, minerais, plantas, locais descobertos e histórias do mundo.
+13. Vida do mundo: rotinas de NPCs, calendário, dia/noite, clima e festivais sazonais que também possam ser descobertos fora dos dias de evento.
+14. Caravanas: escoltas cooperativas, ataques PvE, entregas e reputação dos comerciantes.
+15. Arena de eventos: bosses mundiais, provas cooperativas, desafios de guilda e eventos sazonais, com participação opcional e recompensas equilibradas.
+16. Progressão de longo prazo: títulos, conquistas, cosméticos obtidos a jogar, reputação regional, coleções e domínio de habilidades por classe.
+17. Exploração marítima: barcos controláveis, pequenas ilhas, naufrágios, mapas do tesouro e rotas de navegação.
+
+REGRAS DE SEGURANÇA/INTEGRIDADE:
+- Não criar recompensas infinitas nem duplicação de itens; validar transações e inventários no servidor/Firebase.
+- Não confiar em XP, moeda, loot ou resultados PvP enviados diretamente pelo cliente.
+- Não criar atividades que bloqueiem o progresso principal.
+- Usar limites de taxa, validação de permissões e regras Firestore adequadas.
+- Para mobile: LOD, instancing, frustum culling, colisores simples e streaming por região.
+
+TESTES/ENTREGA:
+- Testar cidade, entrada na Guilda, Hospital, rios, pontes, porto, interiores, colisões, água e transição entre zonas.
+- Testar PC e telemóvel em horizontal, FPS, memória, Firebase e multiplayer.
+- Relatar que partes são apenas visuais e que sistemas já estão realmente ligados.
+- Não afirmar que pesca, agricultura, navegação, eventos ou missões estão implementados se forem apenas objetos no cenário.
+- Não remover nem reescrever os sistemas existentes. Entregar lista de ficheiros alterados e testes executados.

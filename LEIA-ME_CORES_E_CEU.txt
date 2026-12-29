@@ -1,0 +1,16 @@
+AETHERFALL — PACOTE COLORIDO COM CÉU
+
+O que mudou:
+- Materiais e cores PBR adicionados aos modelos GLB.
+- Cidadela, hospital, Guilda dos Aventureiros, casas, interiores, rios, lagos, floresta, deserto, ruínas, porto e montanhas recebem paletas de cores.
+- O GLB principal inclui domo de céu azul em gradiente, nuvens e sol visual.
+
+Como ver as cores no Blender 5.3:
+1. Importe o GLB principal: Ficheiro > Importar > glTF 2.0 (.glb/.gltf).
+2. Na área 3D, mude o modo de sombreado para Pré-visualização de Material (ícone de esfera xadrez/terceira esfera no canto superior direito).
+3. O modo Sólido pode mostrar tudo cinzento mesmo quando os materiais existem.
+4. Para ver a cena com iluminação, use Pré-visualização de Material ou Renderizado.
+
+O céu está incluído como geometria (dome, nuvens e sol) para aparecer no Blender e em motores 3D que carreguem o GLB. Para um ciclo dia/noite, o jogo deverá controlar a iluminação e a cor do céu.
+
+A geometria permanece estática; interações e animações continuam a exigir programação no motor do jogo.

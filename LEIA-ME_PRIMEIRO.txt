@@ -1,0 +1,48 @@
+AETHERFALL ONLINE — EXPANSAO DO MUNDO ABERTO / ANDAR 1
+
+O QUE FOI PRESERVADO
+O pacote foi construído em cima da cena anterior: Cidadela de Alvorada, castelo, floresta, deserto, ruínas, planícies, masmorra, Torre dos 54 Andares, casas/interiores, Sede_da_Guilda e Clinica_da_Cura.
+A Sede_da_Guilda recebeu detalhes visuais e pontos para o sistema da Guilda dos Aventureiros. A Clinica_da_Cura foi destacada como Hospital de Alvorada e recebeu um anexo de enfermaria.
+
+NOVO CONTEUDO VISUAL
+- Grande Rio de Alvorada, Lago Azul, cascata, margens, pontes, canaviais e pontos de pesca.
+- Costa Oriental com mar, praia, Porto dos Pescadores, cais, barcos, mercado de peixe e farol.
+- Vale das Fazendas com plantações, canais de rega, moinho, celeiro, currais e pista de montarias.
+- Montanhas, Mina da Serra, carris, minerais e Caverna dos Cristais.
+- Termas, Observatório Antigo, Bosque Secreto, miradouros, acampamentos, ervas raras, baús e checkpoints de parkour.
+- Banco de Alvorada e novas construções de aldeia/porto com interiores mobilados.
+
+FICHEIRO PRINCIPAL
+Aetherfall_Mundo_Aberto_Expandido.glb — mundo completo combinado.
+
+CHUNKS POR ZONA
+Cidadela_Alvorada_Expandida.glb
+Floresta_Esmeralda.glb
+Deserto_das_Areias.glb
+Ruinas_Antigas.glb
+Planicies_de_Aetherfall.glb
+Castelo_de_Alvorada.glb
+Dungeon_Andar_1_Boss.glb
+Torre_dos_54_Andares.glb
+Costa_e_Portos.glb
+Rios_e_Lagos.glb
+Fazendas_e_Aldeias.glb
+Montanhas_e_Minas.glb
+Segredos_e_Exploracao.glb
+
+FICHEIROS AUXILIARES
+- PROMPT_GOOGLE_AI_STUDIO_EXPANSAO.txt: prompt detalhado para integração segura.
+- PONTOS_DE_INTERESSE_E_ATIVIDADES.json: âncoras e ideias de sistemas de longo prazo (inclui casas de jogadores, caravana e arena mundial).
+- MAPA_GERAL_EXPANDIDO.png: esquema da distribuição das regiões.
+- RELATORIO_VERIFICACAO.json: verificação técnica dos GLBs.
+
+ABRIR NO BLENDER 5.x
+1. Extrai o ZIP.
+2. Blender > Ficheiro > Importar > glTF 2.0 (.glb/.gltf).
+3. Escolhe Aetherfall_Mundo_Aberto_Expandido.glb.
+4. Clica Importar; na viewport, usa Home para enquadrar.
+
+IMPORTANTE
+Os GLBs são cenários 3D estáticos. Os edifícios, rio, cais, animais, baús, POIs e interiores são objetos visuais; não têm ainda lógica de jogo. O Google AI Studio deve ligar interações, colisões, natação/barcos, pesca, agricultura, mineração, NPCs, missões, eventos e recompensas ao código e Firebase existentes.
+
+Para telemóveis, recomenda-se carregar os chunks por região em vez de carregar o GLB completo de uma vez, com LOD/instancing, culling e colisores simples.

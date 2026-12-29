@@ -1,0 +1,13 @@
+AETHERFALL ONLINE — INTEGRAÇÃO DO MUNDO COLORIDO E DO CÉU
+
+IMPORTANTE: O GLB agora inclui materiais PBR coloridos, um domo de céu azul em gradiente, nuvens brancas e um sol visual. Não substituas estes materiais por material cinzento.
+
+1. Carrega Aetherfall_Mundo_Aberto_Expandido.glb e preserva os materiais do ficheiro.
+2. Usa os materiais baseColorFactor do GLB; não atribuas um material cinzento genérico a todos os meshes.
+3. Mantém o domo Ceu_Domo_Azul_Gradiente, as Nuvens_Brancas_12_Grupos e o Sol_Visual_Dourado como cenário de fundo. O céu deve ser renderizado atrás da cidade, sem ocultar objetos do mundo. Se a engine permitir, configura o domo como sky background/sky dome e mantém o depth/culling corretos.
+4. Se implementares ciclo dia/noite, cria uma transição suave de cor do céu e da luz direcional; não removas o domo sem criar um substituto funcional.
+5. Preserva todos os nomes dos objetos e as regiões/chunks, bem como o hospital, a Guilda dos Aventureiros, lojas, estalagem, casas e interiores.
+6. O cenário é estático: implementa colisões, navmesh, portas, interiores acessíveis, água animada, ondas, cascatas, vento nas árvores, NPCs, missões e atividades em sistemas separados. Não declares estes elementos interativos apenas por existirem no GLB.
+7. Otimiza a renderização para telemóveis: frustum culling, LOD, instancing de vegetação repetida, carregamento por região e sombras limitadas.
+8. Não alteres autenticação Firebase, personagens, classes de armas, combate, equipas, chat, progressão, regra de morte nem o modo paisagem.
+9. Antes de substituir a área atual, cria uma cópia/backup e testa a importação numa cena de teste. Confirma visualmente as cores, o céu, os interiores e os pontos de referência.
